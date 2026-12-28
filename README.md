@@ -46,7 +46,7 @@ You learn by doing. Every step is a real job for a small business, done in Claud
 3. **Open the folder** in [OpenCode](https://opencode.ai/desktop), a free app with free models, or in Claude Code if you have a paid Claude plan. Open the whole `ai-literacy-for-work` folder.
 4. **Say `hi`.** That's all. The app needs one message from you to wake the agent, and any words will do. **The agent then starts Step 00 by itself.** You don't have to choose anything or know what to ask.
 
-Never done these before? [Step 00, Part B](step-00-before-you-come/README.md) shows every click, from the GitHub account to OpenCode. Next time, open a new session, say `hi`, and tell the agent the last step you finished.
+Never done these before? [Step 00, Part B](step-00-before-you-come/README.md) shows every click, from the GitHub account to OpenCode. Next time, open a new session and say `hi`. You can stop at any time, even in the middle of a step: the agent keeps your place in a small file, `LESSON-PROGRESS.md`.
 
 | ❌ Not like this | ✅ Like this |
 | --- | --- |

@@ -1,5 +1,7 @@
 # Step 05: Teach Claude a Skill and Connect It to a Source
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `Teach me step 05`: your agent takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You've written the same instructions several times now. A **skill** lets you write them once, so any chat can do the job your way. A **connector** lets Claude reach a source outside the chat. You build your own skill for Mariam's monthly memo, test that it loads when it should (and only then), and connect Claude to an official documentation source, then check what it brings back.
 
 > 🖋️ **Inkwell's ask:** Mariam wants every monthly memo to look the same, without anyone explaining the format again. And Hina keeps asking AI how to do things in Excel, and twice it named menus that don't exist.
@@ -135,6 +137,14 @@ When Claude asks permission to use the connector's tool, choose **allow once**, 
 - **The memo still gets checked:** same numbers as your checked summary, every caveat kept. A skill makes a format repeatable; it doesn't make the numbers right.
 - **The connector:** your three answers are written above the connection, and you traced at least two steps of its answer to the page it cited.
 - **Real accounts:** you wrote a decision for one, and connected none.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me when my skill should load and when it shouldn't, with one example of each. Then ask me what a connector can reach that a chat can't, and why that needs care. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

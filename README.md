@@ -11,6 +11,11 @@
 A free, hands-on AI literacy bootcamp for everyone, in two modules (about 15 hours of guided work). Learn how to use AI assistants, delegate tasks to AI agents, manage AI Workers and check their work yourself. Learn on your own, with an instructor, in a classroom, online or in your organisation, and move on as you show you can do each step. Built entirely on free tools: the free plans of Claude and ChatGPT, and OpenCode with its free models.
 
 > [!IMPORTANT]
+> **🧑‍🏫 You don't read this bootcamp like a book. The AI teaches it to you.**
+>
+> Fork this repo, clone your fork, open the folder in **OpenCode** (free) or **Claude Code**, and say **hi**. The agent starts teaching by itself, from Step 00. It reads the files, tells you what to do next, explains it, asks you questions and checks your answers. You follow its directions and do the work. **[How to use this bootcamp](#how-to-use-this-bootcamp-the-ai-teaches-you)** shows you how.
+
+> [!NOTE]
 > **Everything here works on the free plans.** You never need to pay for an AI app. Every step was designed around what free Claude and free ChatGPT can do (checked 18 December 2026), and around their limits: when one app says you've reached your limit, you switch to the other and carry on. In Module 2 you add **OpenCode**, a free, open-source AI agent with free models, which works on a folder of files and takes the load off the two chat apps. [What the free plans can do](docs/free-plans.md) has the details.
 
 Most AI courses teach you to ask AI questions. This bootcamp teaches the next step: **hand AI a whole job, check what comes back before anyone relies on it, and decide what AI may do on its own.** That is what working with AI at work really means, and it's the first step toward working with **AI Workers**: AIs that hold a role on a team, inside limits people set.
@@ -29,6 +34,44 @@ You learn by doing. Every step is a real job for a small business, done in Claud
 - verify results, and stay accountable for them
 
 **New here?** Read the [Student Guide](docs/student-guide.md) first: what you need, how the work goes, and what finishing means, in five minutes. **Learning on your own?** See [Learning on your own](docs/independent-learning.md). **Teaching it?** Start with the [Instructor Guide](docs/instructor-guide.md) and the [slide decks](https://panaversity.github.io/ai-literacy-for-work/slides/), which open in any browser.
+
+## How to use this bootcamp: the AI teaches you
+
+**You are not expected to read this repo line by line.** The step pages are written for your AI agent as much as for you. The agent reads them and teaches you, and you learn by talking with it and doing the work.
+
+**Start in four moves:**
+
+1. **Fork** this repo to your own GitHub account.
+2. **Clone** your fork to your computer with GitHub Desktop.
+3. **Open the folder** in [OpenCode](https://opencode.ai/desktop), a free app with free models, or in Claude Code if you have a paid Claude plan. Open the whole `ai-literacy-for-work` folder.
+4. **Say `hi`.** That's all. The app needs one message from you to wake the agent, and any words will do. **The agent then starts Step 00 by itself.** You don't have to choose anything or know what to ask.
+
+Never done these before? [Step 00, Part B](step-00-before-you-come/README.md) shows every click, from the GitHub account to OpenCode. Next time, open a new session, say `hi`, and tell the agent the last step you finished.
+
+| ❌ Not like this | ✅ Like this |
+| --- | --- |
+| Read every page from top to bottom, then try to begin | Open the folder, say `hi`, and let the agent begin |
+| Copy prompts one after another without knowing why | Let the agent explain each piece, and ask "why?" |
+| Get stuck and search through the files | Tell the agent: "Explain that more simply", "Show me an example" or "I'm lost" |
+| Say yes to everything | Answer its questions in your own words, and check what the AI made |
+
+**What it sounds like** (an example, yours will be different):
+
+> **You:** Hi. I finished Step 00.
+>
+> **Agent:** Then today is **Step 01: why AI sounds right and is wrong**. You will run four short tests in Claude and ChatGPT. Before the first one: if you ask an AI for the best paper supplier in your city, what do you think it does to find the answer?
+>
+> **You:** It looks it up?
+>
+> **Agent:** Sometimes, but not always. Let's find out. Open a new chat in Claude, paste the question I give you, and tell me what comes back.
+
+**Two sessions, two jobs.** With the whole folder open, the agent is your **teacher**. In Module 2 you also open the `inkwell-desk` folder inside it, and there the agent is your first **AI Worker**: you give it the job and you check what it does.
+
+**Can't install apps?** On the browser route, open the step's page on GitHub, copy it into a new Claude or ChatGPT chat, and add: `Teach me this step, one small piece at a time. Ask me questions and wait for my answers. Don't show me the practice answers.`
+
+**Your teacher asks the questions.** The agent does not lecture you. It asks, you answer in your own words, and it gives you a hint when you are wrong. Every step ends with a conversation called **Talk it through with your teacher**, before you move on.
+
+**What stays yours.** You make the decisions, you do the checking, and you commit and push in GitHub Desktop. The agent never does these for you.
 
 ## The path: from chatbot to AI Worker
 
@@ -113,9 +156,9 @@ Times are estimates for planning. The modules fit any schedule and setting: two 
 
 ## How each step works
 
-Every step has the same parts, so you always know where you are:
+Your agent takes you through each step. Every step has the same parts, so you always know where you are:
 
-- **The idea:** the concept, in a few minutes of reading. Your instructor talks it through.
+- **The idea:** the concept, in a few minutes. Your agent, or your instructor in a class, talks it through with you.
 - **Do it:** numbered instructions, with prompts in boxes you copy and paste.
 - **Check it:** what a good result looks like, and what to look for when it isn't.
 - **Practice questions:** 11 to 14 questions, enough to cover what the step teaches, in the style of the Claude Certified Associate exam, for home. Answer on your own, without AI, then open the answers.

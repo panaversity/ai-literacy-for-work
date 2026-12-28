@@ -1,5 +1,7 @@
 # Step 09: Your Final Job, from Start to Finish
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `Teach me step 09`: your agent takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Everything comes together. You take one job, ideally one from your own work or study, and do it the whole way on your own: a four-part brief, checks written first, a plan, the run, the checks, a decision and a job record. Then you show it to a partner in two minutes. That job record is your proof that you can do it.
 
 > 🖋️ **Inkwell's ask:** On Monday Mariam will hand you a job and walk away. She wants to see, before then, that you can take a job from start to finish on your own, and show her what you checked.
@@ -105,6 +107,14 @@ Your partner scores your job record on the [final job assessment](../docs/final-
 - At least one check has evidence you produced yourself: a number you recomputed or a line you found in a source.
 - Your decision says who decides next. If it's someone else's decision, the job record says so.
 - Nothing in your material is confidential or personal.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Be the person who has to rely on my work. Ask me how I know that it is right, what I corrected and what I decided myself. Don't accept "I checked it" without the evidence. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

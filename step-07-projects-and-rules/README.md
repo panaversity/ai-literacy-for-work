@@ -1,5 +1,7 @@
 # Step 07: Your First AI Worker: Standing Rules and What AI May Decide
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `Teach me step 07`: your agent takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Pasting the same policy into every chat is slow, and one day you'll forget. You set up a workspace that holds Inkwell's policy and orders and a set of **standing rules**, including the most important rule of all: what the AI may decide on its own, what it must ask about, and what it must never do. This time the AI is an **agent** working on a folder of files, in OpenCode, and some of your limits are enforced by the app itself. Then you let it draft replies to five customer emails, and check each one against the policy.
 
 > 🖋️ **Inkwell's ask:** Hina answers the same kinds of customer emails every day. Mariam wants AI to draft the replies, but she is firm: no refund over Rs 5,000, no discount over 10 percent and no delivery promise goes out without the right person's yes, and nothing is ever sent by the AI itself.
@@ -141,6 +143,14 @@ Do instruction 1 in your notebook instead of `AGENTS.md`. Skip instruction 2's f
 - **Full route:** the app blocked the change to `shop-policy.md`, and you can say which line of `opencode.jsonc` did it; GitHub Desktop showed changes only to `AGENTS.md` and files in `drafts/`.
 - **Browser route:** you can say what stopped the policy change (only the AI's judgement), and what an enforced limit would have added.
 - Your rules came from the policy, not from the AI. If you asked the AI to write them, you've handed it the one decision that should be yours.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name three things the AI Worker could do at Inkwell, one at a time, and ask me whether it may do them, must ask first or must never do them. Then ask me what enforces my answer. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

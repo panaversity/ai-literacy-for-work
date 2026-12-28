@@ -1,5 +1,7 @@
 # Step 01: Why AI Sounds Right and Is Wrong
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `Teach me step 01`: your agent takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Before you hand AI any real work, you need to know where its answers come from, so you know when to trust them. You run four short tests in both apps, predict each result first, and check every answer against something you can prove.
 
 > 🖋️ **Inkwell's ask:** Mariam once asked a chatbot for "the best paper supplier in Karachi" and it named a company that doesn't exist. She wants to know why that happens, and how her new assistant will avoid being fooled.
@@ -155,6 +157,14 @@ Compare your table with a neighbour's. On your own? Go through the questions bel
 - For test 4, the two answers almost certainly differ. That's normal, and it's why you check every answer, not the app.
 
 Your rule from instruction 8 should mention **evidence**: a source you opened, a number you worked out, a fact you could check. If your rule says "when it sounds confident", run test 2 again.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me which test surprised me most and what I had expected. Then ask me why an answer can sound sure and still be wrong, in my own words. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 08: When AI Goes Wrong
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `Teach me step 08`: your agent takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Sooner or later an AI result will be wrong in a way your checks catch, or nearly miss. You take a real bad run, Hina's from this morning, and find **where each failure lives** before you change anything. Then you make the one change that would have prevented most of it.
 
 > 🖋️ **Inkwell's ask:** Hina nearly sent five replies this morning that would have cost Inkwell more than Rs 30,000 and promised a stranger a supplier's phone number. Mariam doesn't want Hina blamed or AI banned. She wants to know what went wrong, and what stops it happening again.
@@ -88,6 +90,14 @@ Where it disagrees, check the files and decide yourself. (Browser route: paste t
 - Every problem in your table has evidence: a line in the files, a policy section or your Step 02 numbers.
 - Not one problem's fix is "use a better model". Look at the brief: what did "be helpful and keep customers happy" push the AI towards?
 - Your one change should cover the most rows. Compare with a neighbour (or, on your own, with the five places table): did you choose the same change?
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me where one failure lived: the brief, the material, the rules or the check. Don't tell me if I have it wrong: give me a hint. Then ask me which single change I would make first. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

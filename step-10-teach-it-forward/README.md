@@ -1,5 +1,7 @@
 # Step 10: Teach It Forward
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `Teach me step 10`: your agent takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You've finished the bootcamp. The best next step is to teach it: take at least one other person through it, using the [Instructor Guide](../docs/instructor-guide.md): a friend, a colleague, a family member, a classmate, or a group. Teaching is the hardest test of whether you understood: you'll have to explain why AI sounds right and is wrong, why the checks come first, and what an AI may decide, to someone who has never heard of any of it.
 
 > 🖋️ **Inkwell's ask:** Mariam has a second shop opening, and its assistant has never used AI. She wants you to teach them the way you were taught, so both shops work the same way.
@@ -53,6 +55,14 @@ In Urdu and Roman Urdu too: see the [glossary](../docs/glossary.md).
 - You didn't give away the practice case's answers; your learners found them by checking.
 - Your learners' final jobs were scored on the assessment sheet.
 - Your teaching record has at least one thing that went wrong and what you did about it.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me to teach you Step 01 in two minutes, as if you had never used AI. Then ask me one question that a real beginner would ask, and tell me what was unclear. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Reflection
 

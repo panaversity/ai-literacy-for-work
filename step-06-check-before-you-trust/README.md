@@ -1,5 +1,7 @@
 # Step 06: Check Before You Trust
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `Teach me step 06`: your agent takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 This is the step the whole bootcamp turns on. You write your checks **before** the AI's work comes back, run four kinds of check on it, ask the other AI for a second opinion, and decide: accept, correct or reject. The job is choosing December's paper supplier from three quotes, where a wrong answer costs real money.
 
 > 🖋️ **Inkwell's ask:** Mariam needs 100 reams of A4 paper delivered by Friday 11 December. Three suppliers sent quotes, and they're written in three different ways. She wants a recommendation she can sign without redoing the sums herself, and a record that shows it was checked.
@@ -77,6 +79,14 @@ Compare its findings with your own. Where it disagrees with you, go back to the 
 - Your traces cover the claims that change the decision. "Includes tax" and "delivered in N working days" each need a line from the source.
 - If ChatGPT and Claude agreed but your recompute didn't, your recompute wins until you find your own mistake.
 - Your job record says **who decides**. The AI recommends; you check; Mariam decides.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me why I wrote my checks before I saw the answer. Then ask me to defend my supplier decision with one number that I worked out myself. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

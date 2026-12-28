@@ -1,5 +1,7 @@
 # Step 02: Your First Whole Job
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `Teach me step 02`: your agent takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Stop asking AI one question at a time and hand it a whole job: the material, the reader and what to hand back. You turn Faraz's November order list into a summary for Mariam, then check it line by line, because what reaches Mariam is still your responsibility.
 
 > 🖋️ **Inkwell's ask:** Every month Mariam asks Faraz, "How did we do?", and every month he spends an evening with a calculator. She wants to know whether AI can produce the November summary, and what someone would still need to check.
@@ -108,6 +110,14 @@ Would I send the first try to Mariam?  Yes / No, because...
 - Did the AI's answer to instruction 6 match what it actually did in instruction 3? An AI's account of its own work is a claim, too.
 
 Step 03 fixes the job itself, so the next run gets these right.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what I gave the AI, what I asked it to hand back and what I checked myself. Then ask me what could have happened if I had sent the summary to Mariam without reading it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

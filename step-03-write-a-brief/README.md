@@ -1,5 +1,7 @@
 # Step 03: Write a Brief and Run It Again
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `Teach me step 03`: your agent takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Most bad AI results come from a job that left something out. You learn the **four-part brief**, write one yourself for the November summary, ask the AI to plan before it starts, and run the job again, this time in ChatGPT. Then you compare the result with your own line check from Step 02.
 
 > 🖋️ **Inkwell's ask:** Mariam liked how fast the first summary came back, but not that it was wrong. She wants the same job done right the first time, by anyone in the shop, in either app.
@@ -90,6 +92,14 @@ Run it in a new chat with the order file. Are the totals the same as your Englis
 - The AI's plan should have listed a check for repeated order IDs and one for line totals. If it didn't, did your brief ask for them?
 - If the two apps agreed on the totals, that's a good sign, not proof: your own line check is the proof.
 - Look at the brief's **Constraints**. Did you say what the AI should do when something is unclear? If not, how did it decide?
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the AI had to guess in Step 02 that it didn't have to guess today. Then ask me which part of my brief made the biggest difference, and how I can tell. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 00: Before You Come
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `hi`: your agent starts this step by itself and takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)). Not set up yet? Follow this page as far as Part B, and your agent can take over from there.
+
 Set up at home, before your first session, so the first hour of Module 1 goes on learning, not on email codes over a crowded network. It takes about 35 minutes on the browser route, or 75 on the full AI Worker route. You need a laptop, a Wi-Fi connection, and an email address you can open.
 
 > 🖋️ **Inkwell's ask:** Mariam is hiring an assistant who can get routine work done with AI and check it before anyone relies on it. Before you start, she wants you able to open the three AI apps on your laptop and to know what is safe to paste into them.
@@ -121,7 +123,7 @@ You now have a folder `Documents/ai-literacy-for-work` on your laptop. Inside, t
 **8. Install OpenCode and open the Inkwell desk.** On Wi-Fi:
 
 1. Go to [opencode.ai/desktop](https://opencode.ai/desktop) and download the **Desktop** app for your laptop (Windows, macOS or Linux). Install it like any other app. If your laptop warns that the app came from the internet, check the download came from opencode.ai, then allow it.
-2. Open OpenCode and open the `inkwell-desk` folder **inside** your clone: `Documents/ai-literacy-for-work/inkwell-desk`. Open that folder, not the whole bootcamp folder: its settings file holds the limits.
+2. Open OpenCode and open the `inkwell-desk` folder **inside** your clone: `Documents/ai-literacy-for-work/inkwell-desk`. For this test and for the AI Worker in Module 2, open that folder and not the whole bootcamp folder: its settings file holds the limits. (The whole folder is for your lessons: open it in another session, say `hi`, and your agent becomes your teacher.)
 3. Type `/models` to open the model list, and choose a model marked **Free**. Prefer one whose description says your data **isn't used for training**. On 20 December 2026 our pick was *DeepSeek V4.1 Flash 1214 Free* (its provider keeps nothing and doesn't train on it), but the list changes, so any free model that says so will do ([Free plans](../docs/free-plans.md#opencode-and-its-free-models)). Write the model's name in your notebook.
 4. Send:
 
@@ -148,6 +150,14 @@ You're ready for Module 1 when all of these are true (the full-route items only 
 - [ ] A **My AI work** folder is in your Documents, outside the bootcamp folder.
 - [ ] **My AI notebook** exists, with your name and your goal at the top.
 - [ ] Your laptop, phone and power bank are fully charged.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what I want to be able to do with AI after this bootcamp, and why. Then ask me what I should never paste into a chat, and how I know that training is turned off. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Reflection
 

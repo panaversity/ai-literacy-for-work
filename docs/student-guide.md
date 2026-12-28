@@ -2,6 +2,9 @@
 
 Welcome. This page tells you, in five minutes, what this bootcamp is, what you need, how the work goes, and what "finished" means. Read it once before [Step 00](../step-00-before-you-come/README.md), and come back whenever you're unsure where you are.
 
+> [!IMPORTANT]
+> **🧑‍🏫 The AI teaches this bootcamp. You don't read it like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `hi`: your agent starts teaching by itself, from Step 00. It gives you directions, asks you questions and checks your answers ([how to use this bootcamp](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 ## What you'll learn
 
 How to **hand AI a whole job, check what comes back before anyone relies on it, and decide what AI may do on its own.** You climb one ladder: a **chatbot** (you ask, it answers), an **AI assistant** (you work together on a piece of work), an **AI agent** (it works through a task on your files) and an **AI Worker** (a recurring job with its own rules and limits, and a person accountable for it). By the end you can set up your first AI Worker and prove, with a job record, that you checked its work.

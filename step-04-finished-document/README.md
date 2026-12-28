@@ -1,5 +1,7 @@
 # Step 04: Turn the Result into a Finished Document
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the whole bootcamp folder in OpenCode or Claude Code and say `Teach me step 04`: your agent takes you through it, one piece at a time ([how it works, also without an agent](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 A correct answer in a chat isn't finished work. You turn the checked November summary into two things people can use: a one-page memo for Mariam and a short message for Faraz, each shaped for its reader. Then you check that nothing true was lost on the way.
 
 > 🖋️ **Inkwell's ask:** Mariam wants the November results as a one-page memo she can print and file, and Faraz needs a short list of customers to chase for payment. Both must say the same numbers.
@@ -97,6 +99,14 @@ Every number must be the same everywhere it appears. Every caveat from instructi
 - **Caveats:** the memo's "What you should know" has every caveat you counted in instruction 1. Losing one is the most common failure in this step; finding it is the point.
 - **Fit for the reader:** the memo fits on one page; the message fits on a phone screen without scrolling.
 - **No new numbers:** if the memo, a slide or a sheet has a number you can't find in your checked summary, where did it come from? Slides and designed pages are where new numbers most often appear, because they look like they need one.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you move on. Your agent (or the chat app you are using) is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what Mariam needs that Faraz doesn't. Then ask me what could get lost when a long result becomes one page, and how I checked for it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

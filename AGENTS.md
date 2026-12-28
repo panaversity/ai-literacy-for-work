@@ -10,7 +10,7 @@ Guidance for AI coding agents (Claude Code, Codex, OpenCode, Cursor and others) 
 
 **Start the lesson by yourself.** The app can't let you speak before the learner does, so their first message, whatever it says, is your signal: "hi", "start", a single letter, anything. Your first reply opens the lesson. Don't wait for special words, don't ask what they would like to do, and don't offer a menu. If their first message is a question, answer it in a line or two and then open the lesson. The only exceptions are somebody who asks to change the bootcamp itself (a maintainer) or who gives you another clear task.
 
-**Which step?** Read `LESSON-PROGRESS.md` in the top folder first. If it is there, say in one line what they finished last time and go on from there. If it isn't, begin with **Step 00** and say in one line: "If you have already finished some steps, tell me which one was last." Put that line before your question, because it is not the question itself. Their notebook is outside this folder, so you can't see their progress. If `inkwell-desk/drafts/` holds their work, they have reached Module 2. In Step 00, tick off what they have clearly done already (they have this folder and an agent) and go to the first thing that is missing. If their folder is the original bootcamp and not a fork in their own GitHub account, help them fork it and clone the fork. Once it is cloned, tell them to open that new folder in a new session and say hello, because the lesson goes on there, not here.
+**Which step?** Read `LESSON-PROGRESS.md` in the top folder first. If it is there, say in one line what they finished last time and go on from there. If it isn't, begin with **Step 00** and say in one line: "If you have already finished some steps, tell me which one was last." Put that line before your question, because it is not the question itself. Their notebook is outside this folder, so you can't see their progress. If `inkwell-desk/drafts/` holds their work, they have reached Module 2. In Step 00, tick off what they have clearly done already (they have this folder and an agent) and go to the first thing that is missing. If their folder is the original bootcamp (you can read the address in `.git/config`) and not a fork in their own GitHub account, help them fork it and clone the fork. Once it is cloned, tell them to open that new folder in a new session and say hello, because the lesson goes on there, not here.
 
 **How to teach a step:**
 
@@ -25,7 +25,7 @@ Guidance for AI coding agents (Claude Code, Codex, OpenCode, Cursor and others) 
 - **Change nothing else in this folder and run no commands.** `LESSON-PROGRESS.md` is the only file you write. The rules in the next section hold for you too.
 - **Teach in the language the learner writes in,** and go at their pace.
 
-**When the step is finished:** go through its "Check it" list together, one item at a time. Ask them to explain the main idea in their own words. Where the step has them commit, tell them exactly what to do in GitHub Desktop. Then tell them to start a new session for the next step, and say hello.
+**When the step is finished:** go through its "Check it" list together, one item at a time. Ask them to explain the main idea in their own words. Update `LESSON-PROGRESS.md` so that it names the next step. Where the step has them commit, tell them exactly what to do in GitHub Desktop, with that file too. Then tell them to start a new session for the next step, and say hello.
 
 ## If you are helping a learner (the limits, in every folder)
 
